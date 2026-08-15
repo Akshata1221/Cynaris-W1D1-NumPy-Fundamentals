@@ -25,6 +25,9 @@ The numerical columns analyzed are:
 - Founded
 - Number of employees
 
+
+## Project Output
+
 === Array Fundamentals ===
 1D array: [10 20 30 40 50]
 1D shape: (5,)
@@ -42,8 +45,6 @@ The numerical columns analyzed are:
   [7 8]]]
 3D shape: (2, 2, 2)
 
-
-## Project Output
 === Array Operations ===
 Broadcasting (+5): [15 25 35 45 55]
 Vectorised multiplication (*2): [ 20  40  60  80 100]
@@ -69,6 +70,7 @@ Correlation:
  [-0.155571    0.08412164  1.        ]]
 
 NumPy fundamentals completed successfully.
+
 
 ## Project Structure
 
