@@ -1,0 +1,13 @@
+1. Explain what you built today and why you made your key design decisions.
+Answer:
+Today, I worked on the Python fundamentals required for AI and ML development. I practiced variables, data types, conditional statements, loops, functions, lists, dictionaries, and basic Python operations.
+My main design decision was to keep the code simple, modular, and reusable by using functions instead of repeating the same logic. This makes the code easier to understand, test, and reuse in future machine learning projects.
+
+2. What was the hardest part? How did you solve it?
+Answer:
+The hardest part was understanding how to structure the logic properly, especially when combining loops, conditions, and functions.
+I solved it by breaking the problem into smaller steps and testing each part separately. I also checked the output after each change instead of writing the entire solution at once. This helped me identify and fix errors more easily.
+
+3. If you had one more day, what would you improve?
+Answer:
+If I had one more day, I would practice more real-world Python problems and improve my code structure further. I would also work with file handling and external libraries and try to apply these Python concepts to a small AI/ML preprocessing task.
